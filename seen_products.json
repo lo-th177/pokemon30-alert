@@ -4,18 +4,43 @@
     "shop": "Playin",
     "status": "unknown"
   },
-  "https://www.play-in.com/fr/produit/659371/collection-autocollant-pokemon-30-ans-noadkoko-d-alola-fr": {
-    "name": "Collection Autocollant Pokémon : 30 Ans - Noadkoko d'Alola - FR",
+  "https://www.play-in.com/fr/produit/687793/pro-binder-9-pocket-pokemon-30-ans": {
+    "name": "Pro Binder 9-pocket Pokémon 30 Ans",
+    "shop": "Playin",
+    "status": "unknown"
+  },
+  "https://www.play-in.com/fr/produit/659587/coffret-collection-classeur-pokemon-30-ans-fr": {
+    "name": "Coffret Collection Classeur Pokémon : 30 Ans - FR",
     "shop": "Playin",
     "status": "out_of_stock"
   },
-  "https://www.play-in.com/fr/produit/659376/collection-autocollant-pokemon-30-ans-lucario-fr": {
-    "name": "Collection Autocollant Pokémon : 30 Ans - Lucario - FR",
+  "https://www.play-in.com/fr/produit/659634/mini-tin-pokemon-30-ans-jour-lokhlass-fr": {
+    "name": "Mini Tin Pokémon : 30 Ans - Jour - Lokhlass - FR",
+    "shop": "Playin",
+    "status": "out_of_stock"
+  },
+  "https://www.play-in.com/fr/produit/659635/mini-tin-pokemon-30-ans-jour-sulfura-fr": {
+    "name": "Mini Tin Pokémon : 30 Ans - Jour - Sulfura - FR",
+    "shop": "Playin",
+    "status": "out_of_stock"
+  },
+  "https://www.play-in.com/fr/produit/659639/mini-tin-pokemon-30-ans-nuit-pikachu-fr": {
+    "name": "Mini Tin Pokémon : 30 Ans - Nuit - Pikachu - FR",
+    "shop": "Playin",
+    "status": "out_of_stock"
+  },
+  "https://www.play-in.com/fr/produit/659633/mini-tin-pokemon-30-ans-jour-mew-fr": {
+    "name": "Mini Tin Pokémon : 30 Ans - Jour - Mew - FR",
     "shop": "Playin",
     "status": "out_of_stock"
   },
   "https://www.play-in.com/fr/produit/659418/collection-k-o-pokemon-30-ans-evoli-fr": {
     "name": "Collection K.O Pokémon : 30 Ans - Évoli - FR",
+    "shop": "Playin",
+    "status": "out_of_stock"
+  },
+  "https://www.play-in.com/fr/produit/679226/coffret-cadeau-pokemon-30-ans-noctali-ex-et-mentali-ex-chinois-simplifie": {
+    "name": "Coffret Cadeau Pokémon 30 ans : Noctali-ex et Mentali-ex - chinois simplifié",
     "shop": "Playin",
     "status": "out_of_stock"
   },
@@ -34,10 +59,10 @@
     "shop": "Playin",
     "status": "out_of_stock"
   },
-  "https://www.play-in.com/fr/produit/679226/coffret-cadeau-pokemon-30-ans-noctali-ex-et-mentali-ex-chinois-simplifie": {
-    "name": "Coffret Cadeau Pokémon 30 ans : Noctali-ex et Mentali-ex - chinois simplifié",
-    "shop": "Playin",
-    "status": "out_of_stock"
+  "https://www.dracaugames.com/collections/nouveautes/products/pokemon-booster-collection-classique-30-ans-me05-5-30e-anniversaire": {
+    "name": "Voir les détails",
+    "shop": "DracauGames",
+    "status": "in_stock"
   },
   "https://www.dracaugames.com/collections/nouveautes/products/booster-pokemon-30-ans-celebration-unite": {
     "name": "Voir les détails",
@@ -45,16 +70,6 @@
     "status": "in_stock"
   },
   "https://www.dracaugames.com/collections/nouveautes/products/pokemon-coffret-collection-figurine-30e-anniversaire-me05-5-mewtwo": {
-    "name": "Voir les détails",
-    "shop": "DracauGames",
-    "status": "in_stock"
-  },
-  "https://www.dracaugames.com/collections/nouveautes/products/pokemon-collection-autocollant-30e-anniversaire-me05-5-lucario": {
-    "name": "Voir les détails",
-    "shop": "DracauGames",
-    "status": "in_stock"
-  },
-  "https://www.dracaugames.com/collections/nouveautes/products/pokemon-collection-autocollant-30e-anniversaire-me05-5-noadkoko": {
     "name": "Voir les détails",
     "shop": "DracauGames",
     "status": "in_stock"
@@ -71,6 +86,11 @@
   },
   "https://pika-boutique.fr/products/lot-coffret-classeur-30-ans-coffret-dracaufeu-ex": {
     "name": "Lot Coffret Classeur 30 ans + Coffret Dracaufeu ex",
+    "shop": "Pika-boutique",
+    "status": "preorder"
+  },
+  "https://pika-boutique.fr/products/lot-coffret-mew-30-ans-coffret-mewtwo-30-ans": {
+    "name": "Lot Coffret Mew 30 ans + Coffret Mewtwo 30 ans",
     "shop": "Pika-boutique",
     "status": "preorder"
   },
