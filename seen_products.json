@@ -64,34 +64,19 @@
     "shop": "BCD Jeux",
     "status": "preorder"
   },
-  "https://pika-boutique.fr/products/lot-coffret-classeur-30-ans-coffret-dracaufeu-ex": {
-    "name": "Lot Coffret Classeur 30 ans + Coffret Dracaufeu ex",
+  "https://pika-boutique.fr/products/pack-n-1-30-ans-etb-x2-tripack-duopack-coffret-poster": {
+    "name": "Résultats pour « pack n 1 30 ans etb x2 tripack duopack coffret poster »",
     "shop": "Pika-boutique",
-    "status": "preorder"
+    "status": "unknown"
   },
-  "https://pika-boutique.fr/products/pokebox-amphinobi-pokemon-30-ans": {
-    "name": "Pokebox Amphinobi - Pokémon 30 ans",
+  "https://pika-boutique.fr/products/pack-n-2-30-ans-etb-coffret-amphinobi-coffret-nymphali": {
+    "name": "Résultats pour « pack n 2 30 ans etb coffret amphinobi coffret nymphali »",
     "shop": "Pika-boutique",
-    "status": "preorder"
+    "status": "unknown"
   },
-  "https://pika-boutique.fr/products/lot-coffret-mew-30-ans-coffret-mewtwo-30-ans": {
-    "name": "Lot Coffret Mew 30 ans + Coffret Mewtwo 30 ans",
+  "https://pika-boutique.fr/products/pack-n-3-30-ans-coffret-poster-x2-pokebox-duopack": {
+    "name": "Résultats pour « pack n 3 30 ans coffret poster x2 pokebox duopack »",
     "shop": "Pika-boutique",
-    "status": "preorder"
-  },
-  "https://pika-boutique.fr/products/pokebox-nymphali-pokemon-30-ans": {
-    "name": "Pokebox Nymphali - Pokémon 30 ans",
-    "shop": "Pika-boutique",
-    "status": "preorder"
-  },
-  "https://pika-boutique.fr/products/precommande-lot-9-coffrets-first-partners-30th-celebrations-jap": {
-    "name": "Lot 9 coffrets First Partners 30th Anniversary Collection - JAP",
-    "shop": "Pika-boutique",
-    "status": "preorder"
-  },
-  "https://pika-boutique.fr/products/lot-27-ar-first-partners-30th-anniversary-collection-jap": {
-    "name": "Lot 27 AR First Partners 30th Anniversary Collection - JAP",
-    "shop": "Pika-boutique",
-    "status": "preorder"
+    "status": "unknown"
   }
 }
