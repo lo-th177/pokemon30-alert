@@ -1,4 +1,9 @@
 {
+  "https://www.play-in.com/fr/produit/659377/duopack-pokemon-30-ans-evoli-fr": {
+    "name": "Duopack Pokémon : 30 Ans - Évoli - FR",
+    "shop": "Playin",
+    "status": "unknown"
+  },
   "https://www.play-in.com/fr/produit/687793/pro-binder-9-pocket-pokemon-30-ans": {
     "name": "Pro Binder 9-pocket Pokémon 30 Ans",
     "shop": "Playin",
@@ -9,18 +14,8 @@
     "shop": "Playin",
     "status": "unknown"
   },
-  "https://www.play-in.com/fr/produit/659634/mini-tin-pokemon-30-ans-jour-lokhlass-fr": {
-    "name": "Mini Tin Pokémon : 30 Ans - Jour - Lokhlass - FR",
-    "shop": "Playin",
-    "status": "out_of_stock"
-  },
   "https://www.play-in.com/fr/produit/659635/mini-tin-pokemon-30-ans-jour-sulfura-fr": {
     "name": "Mini Tin Pokémon : 30 Ans - Jour - Sulfura - FR",
-    "shop": "Playin",
-    "status": "out_of_stock"
-  },
-  "https://www.play-in.com/fr/produit/659639/mini-tin-pokemon-30-ans-nuit-pikachu-fr": {
-    "name": "Mini Tin Pokémon : 30 Ans - Nuit - Pikachu - FR",
     "shop": "Playin",
     "status": "out_of_stock"
   },
